@@ -1,1 +1,2 @@
-# panda-commerce
+# panda-pro
+

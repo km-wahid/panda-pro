@@ -1,89 +1,371 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
 *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: "Josefin Sans", sans-serif;
 }
-.pink-bg{
-    background-color: #fceae8;
-    border-radius: 10px;
+
+html{
+    scroll-behavior: smooth;
 }
-.carousel-item{
-    padding: 20px 40px;
-    
+
+body{
+    background:#f5f7fb;
+    color:#222;
 }
-.price{
-    color: #ff136f;
-}
-.cursor{
-    cursor: pointer;
-}
-.buy-now-button{
-    background-image: linear-gradient(to bottom,#ff589b 0%,#ff136f 100%);
-    color: white;
-    padding: 7px 25px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
 .container{
-    margin-bottom: 50px;
+    margin-bottom:80px;
 }
-.watch-background{
-    background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
-    border-radius: 5px;
-    color: white;
-    padding: 10px 30px;
-    margin-bottom: 4px;
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    background:#fff !important;
+    border-radius:18px;
+    padding:16px 28px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
 }
-.bag-background{
-    background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(147,67,67,1) 0%, rgba(111,27,27,1) 90% );
-    border-radius: 5px;
-    color: white;
-    padding: 10px 30px;
-    margin-bottom: 4px;
+
+.nav-link{
+    font-weight:600;
+    margin-left:18px;
+    transition:.3s;
 }
-.shoes-background{
-    background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(37,145,251,0.98) 0.1%, rgba(0,7,128,1) 99.8% );
-    border-radius: 5px;
-    color: white;
-    padding: 10px 30px;
-    margin-bottom: 4px;
+
+.nav-link:hover{
+    color:#4f46e5 !important;
 }
-#shoes h6{
-    margin-top: 10px;
+
+/* ===========================
+   HERO
+=========================== */
+
+.pink-bg{
+    background:linear-gradient(135deg,#EEF2FF,#E0EAFF);
+    border-radius:28px;
+    padding:45px;
+    overflow:hidden;
 }
-#backpack h6{
-    margin-top: 10px;
+
+.carousel-item{
+    padding:40px 20px;
 }
-.shoes-buy{
-    color: white;
-    padding: 8px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    background-image: linear-gradient( 94.3deg,  rgba(26,33,64,1) 10.9%, rgba(81,84,115,1) 87.1% );
+
+.carousel-item h1{
+    font-size:52px;
+    font-weight:700;
 }
-.card-body{
-    text-align: center;
+
+.carousel-item p{
+    color:#666;
+    line-height:1.8;
 }
-.card{
-    box-shadow: 5px 5px 10px lightgrey;
+
+.carousel-item img{
+    transition:.5s;
+}
+
+.carousel-item img:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   PRICE
+=========================== */
+
+.price{
+    color:#4F46E5;
+    font-weight:bold;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.buy-now-button{
     border:none;
+    padding:14px 32px;
+    border-radius:40px;
+    font-weight:bold;
+    color:#fff;
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#6366F1,#8B5CF6);
+
+    transition:.3s;
 }
-#contact-us{
-    height: 250px;
+
+.buy-now-button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 30px rgba(99,102,241,.35);
 }
-.input-class{
-    border: none;
-    border-radius: 4px;
-    padding: 7px;
+
+/* ===========================
+   CATEGORIES
+=========================== */
+
+.categories img{
+    width:90px;
 }
-input:focus{
-    border-color: lightskyblue;
+
+.categories h1{
+    font-weight:bold;
 }
-.footer{
-    text-align: center;
+
+.watch-background,
+.bag-background,
+.shoes-background{
+
+    padding:25px 30px;
+    border-radius:22px;
+
+    transition:.4s;
+
+    cursor:pointer;
 }
+
+.watch-background:hover,
+.bag-background:hover,
+.shoes-background:hover{
+
+    transform:translateY(-8px);
+}
+
+.watch-background{
+
+    color:white;
+
+    background:linear-gradient(135deg,#FDBA2D,#F97316);
+}
+
+.bag-background{
+
+    color:white;
+
+    background:linear-gradient(135deg,#3B82F6,#06B6D4);
+}
+
+.shoes-background{
+
+    color:white;
+
+    background:linear-gradient(135deg,#8B5CF6,#EC4899);
+}
+
+/* ===========================
+   PRODUCTS
+=========================== */
+
 .background{
-    background-color: #F7F7F7;
-    padding: 20px 0 20px 0;
-    margin-bottom: 20px;
+
+    background:#EEF2F7;
+
+    padding:70px 0;
+}
+
+#shoes h3,
+#backpack h3{
+
+    font-weight:bold;
+}
+
+.cursor{
+
+    cursor:pointer;
+}
+
+.card{
+
+    border:none;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    background:white;
+
+    transition:.35s;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.08);
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.12);
+}
+
+.card img{
+
+    padding:30px;
+
+    transition:.4s;
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+}
+
+.card-body{
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.card-title{
+
+    font-weight:bold;
+}
+
+.card-text{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+/* ===========================
+   PRODUCT BUTTON
+=========================== */
+
+.shoes-buy{
+
+    border:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    padding:13px 28px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#111827,#374151);
+
+    transition:.3s;
+}
+
+.shoes-buy:hover{
+
+    transform:translateY(-4px);
+
+    background:linear-gradient(135deg,#4F46E5,#8B5CF6);
+}
+
+/* ===========================
+   NEWSLETTER
+=========================== */
+
+#contact-us{
+
+    height:320px;
+
+    border-radius:28px;
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+
+    color:white;
+}
+
+#contact-us h2{
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+}
+
+#contact-us p{
+
+    opacity:.85;
+}
+
+.input-class{
+
+    width:350px;
+
+    max-width:100%;
+
+    padding:15px 20px;
+
+    border:none;
+
+    border-radius:40px;
+
+    outline:none;
+
+    margin-right:10px;
+}
+
+.input-class:focus{
+
+    box-shadow:0 0 0 4px rgba(255,255,255,.3);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+
+    text-align:center;
+
+    color:#888;
+
+    padding:20px 0 40px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .carousel-item{
+
+        text-align:center;
+    }
+
+    .carousel-item h1{
+
+        font-size:38px;
+    }
+
+    .buy-now-button{
+
+        margin-bottom:25px;
+    }
+
+    .categories .col-md-4{
+
+        margin-bottom:20px;
+    }
+
+    .navbar{
+
+        border-radius:12px;
+    }
+
+    .input-class{
+
+        width:100%;
+
+        margin-bottom:15px;
+    }
 }
